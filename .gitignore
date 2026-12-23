@@ -1,0 +1,36 @@
+# Secrets & credentials (NEVER commit)
+.env
+.env.*
+!.env.example
+*.env
+users.json
+*.pem
+*.key
+id_ed25519*
+id_rsa*
+
+# Runtime data, caches, logs & databases
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+*.log
+stats_snapshot.json
+sync_state.txt
+downloads/
+*.save
+*.save.*
+.d
+
+# Dependencies & build outputs
+node_modules/
+__pycache__/
+*.pyc
+dist/
+build/
+
+# Reports & OS junk
+reports/
+*.pdf
+.DS_Store
+Thumbs.db
